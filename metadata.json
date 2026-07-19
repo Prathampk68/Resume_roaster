@@ -1,0 +1,8 @@
+{
+  "name": "Resume Roaster",
+  "description": "Analyze resumes, identify weaknesses, and get brutally honest or constructive feedback to maximize your hiring chances.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
